@@ -1,1 +1,10 @@
 .DS_Store
+
+# Local notebooks and Python environments
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+.env.*
+!.env.example
+wandb/
